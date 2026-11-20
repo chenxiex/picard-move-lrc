@@ -1,0 +1,5 @@
+uuid = "566a976e-975f-4786-bb44-b0f26f03100e"
+name = "Move LRC with Audio"
+description = "Moves matching .lrc lyrics alongside saved audio files, using the audio file's final basename."
+api = ["3.0"]
+license = "GPL-2.0-or-later"
